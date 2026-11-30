@@ -1,19 +1,21 @@
 # Quadro do iagOS
 
+<!-- quadro: https://claude.ai/artifact/U6zjUfRToBQ7k21vEzdbRS -->
+
 O iagOS acabou de nascer: tem o Reversa instalado, a memória do agente organizada em camadas e
 ainda nenhum código próprio.
 
 ## Próximos passos
 
-- você | agora | Dizer o que é o iagOS | duas ou três frases para a abertura do `AGENTS.md`
-- depois | após a descrição | Escolher o caminho do Reversa | `/reversa-new` para projeto novo ou `/reversa` para documentar algo existente
+- você | agora | Dizer o que é o iagOS | duas ou três frases, com o propósito e o que ele não deve virar
+- depois | após a descrição | Escolher o caminho do Reversa | criar o projeto do zero ou documentar algo que já existe
 
 ## Depende de você
 
 ### Descrever o iagOS
 selo: você
-Escrever, em duas ou três frases, o que o projeto é e o que ele não deve virar. Sem isso, a
-constituição do projeto fica com a abertura em branco.
+Escrever, em duas ou três frases, o que o projeto é e o que ele não deve virar. Sem isso, as
+instruções permanentes do projeto ficam com a abertura em branco.
 
 ## Em andamento
 
@@ -21,7 +23,8 @@ constituição do projeto fica com a abertura em branco.
 
 ### Primeiro ciclo do Reversa
 selo: neutro
-Plano de exploração em `.reversa/plan.md`, com todas as fases por fazer.
+O plano do Reversa está pronto, com todas as fases por fazer. Começa depois que você disser
+o que é o iagOS.
 
 ## Entregue
 
