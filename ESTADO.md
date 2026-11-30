@@ -7,22 +7,22 @@ com fluidez, ao modo do JARVIS. É um projeto original, não uma distribuição 
 
 ## Próximos passos
 
-- você | antes do marco 1 | Dizer o tipo do SSD e o modelo do PC | define o adaptador e confirma o UEFI
+- você | antes do marco 1 | Gerar o relatório de hardware do Vaio | um comando no Ubuntu do SSD
 - você | antes do marco 1 | Guardar o que quiser do Ubuntu do SSD | o SSD será apagado
 - agora | próxima sessão | Especificar o marco 1 | requisitos e especificação pelo Reversa
 - depois | após a especificação | Construir o marco 1 | carregador, núcleo mínimo e olhos do agente
 
 ## Depende de você
 
-### Dizer o tipo do SSD e o modelo do PC
+### Gerar o relatório de hardware do Vaio
 selo: você
-Se o SSD é de cabo, parecido com um HD de notebook, ou em forma de régua, encaixado na placa.
-E o modelo do PC, ou pelo menos o ano. Isso define o adaptador para ligar o SSD ao Mac e
-confirma que o PC liga do jeito moderno.
+Ligar o Vaio pelo SSD, entrar no Ubuntu e rodar o comando que o agente preparou. O relatório
+fica na parte do SSD que o Mac lê e mostra o modelo exato e as peças da máquina.
 
 ### Guardar o que quiser do Ubuntu do SSD
 selo: você
-O Ubuntu do SSD será apagado para dar lugar ao iagOS. Copie antes o que quiser manter.
+O Ubuntu do SSD será apagado para dar lugar ao iagOS. Copie antes o que quiser manter. A
+parte de dados do SSD, com suas pastas e arquivos, fica intacta.
 Tire também o HD corrompido de dentro do PC.
 
 ## Em andamento
@@ -48,6 +48,7 @@ id: 2026-11-30
 - Caminho do boot decidido: PCs comuns, carregador próprio, máquina virtual no dia a dia e SSD no PC real.
 
 <!-- commits:inicio -->
+- 2026-11-30 · c7b70ea · Decide a base de boot e os olhos do agente
 - 2026-11-30 · 301a325 · Registra que o iagOS é projeto original, não distribuição Linux
 - 2026-11-30 · fe54a69 · Registra a identidade do iagOS
 - 2026-11-30 · 41e2fae · Cria o quadro do projeto
