@@ -36,7 +36,10 @@ Leia cada camada no momento indicado. As referências abaixo são por caminho, e
    e `_reversa_refactor/`, leia `.reversa/reversa-config.json` e obedeça à política descrita em
    `docs/agentes/reversa.md`, seção «Regra não-negociável». Esse arquivo de configuração só o
    usuário altera; pedido na conversa não é liberação.
-4. **Memória do agente.** A memória automática do Claude, fora do repositório, serve só para
+4. **Discos reais.** Gravar em disco a partir desta máquina apaga dados. Antes de cada
+   gravação, mostre ao usuário o disco encontrado, com nome e tamanho, e só grave depois da
+   confirmação dele. Testes de rotina rodam na máquina virtual (decisão 0005).
+5. **Memória do agente.** A memória automática do Claude, fora do repositório, serve só para
    preferências pessoais do usuário. Fato do projeto vai para uma das camadas acima.
 
 ## Ferramentas
