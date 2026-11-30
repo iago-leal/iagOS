@@ -49,6 +49,7 @@ id: 2026-11-30
 - O Vaio vira a bancada: o Ubuntu fica, e o iagOS entra ao lado dele no menu de boot.
 
 <!-- commits:inicio -->
+- 2026-11-30 · 37451bd · Faz do Vaio a bancada, com o iagOS ao lado do Ubuntu
 - 2026-11-30 · c7b70ea · Decide a base de boot e os olhos do agente
 - 2026-11-30 · 301a325 · Registra que o iagOS é projeto original, não distribuição Linux
 - 2026-11-30 · fe54a69 · Registra a identidade do iagOS
