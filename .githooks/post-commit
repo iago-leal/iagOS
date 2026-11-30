@@ -1,5 +1,8 @@
 #!/bin/sh
-# quadro: registra o commit no ESTADO.md e regera o painel (skill quadro, global)
-s="$HOME/.claude/skills/quadro/scripts/quadro.py"
-[ -f "$s" ] && "$HOME/.claude/bin/py" "$s" commit >/dev/null 2>&1
+# quadro: registra o commit no ESTADO.md e regera o painel
+# (skill quadro, versionada em .claude/skills/quadro; na falta dela, a global)
+s="$(git rev-parse --show-toplevel)/.claude/skills/quadro/scripts/quadro.py"
+[ -f "$s" ] || s="$HOME/.claude/skills/quadro/scripts/quadro.py"
+py="$HOME/.claude/bin/py"; [ -x "$py" ] || py=python3
+[ -f "$s" ] && "$py" "$s" commit >/dev/null 2>&1
 exit 0

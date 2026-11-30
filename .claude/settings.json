@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "s=\"$HOME/.claude/skills/quadro/scripts/quadro.py\"; [ -f \"$s\" ] && \"$HOME/.claude/bin/py\" \"$s\" sessao || true",
+            "command": "s=\"$CLAUDE_PROJECT_DIR/.claude/skills/quadro/scripts/quadro.py\"; [ -f \"$s\" ] || s=\"$HOME/.claude/skills/quadro/scripts/quadro.py\"; py=\"$HOME/.claude/bin/py\"; [ -x \"$py\" ] || py=python3; [ -f \"$s\" ] && \"$py\" \"$s\" sessao || true",
             "timeout": 10
           }
         ]
@@ -18,7 +18,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "s=\"$HOME/.claude/skills/quadro/scripts/quadro.py\"; [ -f \"$s\" ] && \"$HOME/.claude/bin/py\" \"$s\" lembrete || true",
+            "command": "s=\"$CLAUDE_PROJECT_DIR/.claude/skills/quadro/scripts/quadro.py\"; [ -f \"$s\" ] || s=\"$HOME/.claude/skills/quadro/scripts/quadro.py\"; py=\"$HOME/.claude/bin/py\"; [ -x \"$py\" ] || py=python3; [ -f \"$s\" ] && \"$py\" \"$s\" lembrete || true",
             "timeout": 10
           }
         ]

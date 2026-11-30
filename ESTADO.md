@@ -46,6 +46,7 @@ id: 2026-11-30-vaio
 
 <!-- commits:inicio -->
 - 2026-11-30 · 0519b1d · Passa a bancada ao Ubuntu interno do Vaio
+- 2026-11-30 · 36734b7 · Versiona a skill do quadro no repositório, para o Ubuntu do Vaio usá-la
 - 2026-11-30 · b8b9dfc · Corrige: o Vaio não tem HD corrompido
 - 2026-11-30 · 37451bd · Faz do Vaio a bancada, com o iagOS ao lado do Ubuntu
 - 2026-11-30 · c7b70ea · Decide a base de boot e os olhos do agente
