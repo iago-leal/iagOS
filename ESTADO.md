@@ -7,22 +7,11 @@ com fluidez, ao modo do JARVIS. É um projeto original, não uma distribuição 
 
 ## Próximos passos
 
-- você | agora | Abrir a sessão de trabalho no Vaio | clonar o repositório no Ubuntu e abrir o Claude Code nele
-- você | no Vaio | Gerar o relatório de hardware | um comando no Ubuntu do SSD
+- agente | agora | Preparar a bancada | instalar Rust e QEMU no Ubuntu interno do Vaio
 - agora | próxima sessão | Especificar o marco 1 | requisitos e especificação pelo Reversa
 - depois | após a especificação | Construir o marco 1 | carregador, núcleo mínimo e olhos do agente
 
 ## Depende de você
-
-### Gerar o relatório de hardware do Vaio
-selo: você
-Ligar o Vaio pelo SSD, entrar no Ubuntu e rodar o comando que o agente preparou. O relatório
-fica na parte do SSD que o Mac lê e mostra o modelo exato e as peças da máquina.
-
-### Abrir a sessão de trabalho no Vaio
-selo: você
-Ligar o Vaio pelo SSD, entrar no Ubuntu, clonar o repositório e abrir o Claude Code dentro
-dele. A partir daí, o agente instala o que faltar.
 
 ## Em andamento
 
@@ -30,7 +19,7 @@ dele. A partir daí, o agente instala o que faltar.
 
 ### Marco 1: o iagOS liga e diz o próprio nome
 selo: neutro
-- Liga na máquina virtual do Mac e escreve «iagOS» na tela.
+- Liga na máquina virtual do Vaio e escreve «iagOS» na tela.
 - O agente enxerga: lê o diário, vê a foto da tela e confere sozinho se o boot deu certo.
 - Aparece no menu de boot do Vaio, ao lado do Ubuntu, e escreve o nome na tela de verdade.
 
@@ -46,6 +35,14 @@ id: 2026-11-30
 - Limite registrado: projeto original, não uma distribuição Linux.
 - Caminho do boot decidido: PCs comuns, carregador próprio, máquina virtual no dia a dia e SSD no PC real.
 - O Vaio vira a bancada: o Ubuntu fica, e o iagOS entra ao lado dele no menu de boot.
+- A bancada fica no Ubuntu interno do Vaio, e o iagOS entra na partição EFI interna.
+
+### Sessão de trabalho no Vaio
+selo: ok
+id: 2026-11-30-vaio
+- Repositório clonado no Ubuntu interno do Vaio, com o Claude Code aberto nele.
+- Hardware conhecido desde 2026-10-05: Sony VAIO SVF14N13CXB, Core i5-4200U, 7 GiB de RAM, UEFI com Secure Boot desligado.
+- O SSD portátil fica fora do projeto.
 
 <!-- commits:inicio -->
 - 2026-11-30 · b8b9dfc · Corrige: o Vaio não tem HD corrompido
