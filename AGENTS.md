@@ -5,6 +5,10 @@ Linux e do Windows. Foi concebido para a convivência harmônica entre agentes d
 modo que a interação entre eles seja fluida: o sistema atua como um assistente ao modo do JARVIS,
 com controle total dos componentes da máquina por meio do Rust.
 
+O iagOS não é uma distribuição Linux nem deve virar uma: é um projeto original. O Linux é
+inspiração por ser um projeto independente, de apelo comercial fortíssimo, que ganhou o mundo;
+não é base de código nem núcleo a reaproveitar.
+
 Este arquivo guarda só o que é imutável no projeto. Estado, andamento e pendências vivem no
 `ESTADO.md`; o motivo de cada escolha, em `docs/decisoes/`.
 
