@@ -1,0 +1,5 @@
+# Configurações pessoais do Reversa
+.reversa/config.user.toml
+
+# macOS
+.DS_Store
