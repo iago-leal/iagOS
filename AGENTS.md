@@ -1,6 +1,9 @@
 # iagOS
 
-<!-- A DEFINIR pelo Iago: o que é o iagOS, em duas ou três frases, com o propósito e o que ele não deve virar. -->
+O iagOS é um sistema operacional completo, escrito inteiramente em Rust, da mesma categoria do
+Linux e do Windows. Foi concebido para a convivência harmônica entre agentes de IA e humanos, de
+modo que a interação entre eles seja fluida: o sistema atua como um assistente ao modo do JARVIS,
+com controle total dos componentes da máquina por meio do Rust.
 
 Este arquivo guarda só o que é imutável no projeto. Estado, andamento e pendências vivem no
 `ESTADO.md`; o motivo de cada escolha, em `docs/decisoes/`.

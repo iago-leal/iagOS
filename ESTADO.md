@@ -2,20 +2,19 @@
 
 <!-- quadro: https://claude.ai/artifact/U6zjUfRToBQ7k21vEzdbRS -->
 
-O iagOS acabou de nascer: tem o Reversa instalado, a memória do agente organizada em camadas e
-ainda nenhum código próprio.
+O iagOS é um sistema operacional completo em Rust, feito para agentes de IA e humanos conviverem
+com fluidez, ao modo do JARVIS. Por enquanto tem a fundação do repositório e nenhum código próprio.
 
 ## Próximos passos
 
-- você | agora | Dizer o que é o iagOS | duas ou três frases, com o propósito e o que ele não deve virar
-- depois | após a descrição | Escolher o caminho do Reversa | criar o projeto do zero ou documentar algo que já existe
+- agora | próxima sessão | Clarear a ideia antes do código | brainstorm e requisitos do projeto novo pelo Reversa
+- você | quando quiser | Dizer o que o iagOS não deve virar | completa a identidade do projeto
 
 ## Depende de você
 
-### Descrever o iagOS
+### Dizer o que o iagOS não deve virar
 selo: você
-Escrever, em duas ou três frases, o que o projeto é e o que ele não deve virar. Sem isso, as
-instruções permanentes do projeto ficam com a abertura em branco.
+Os limites do projeto, em uma ou duas frases: o que ele recusa ser, mesmo que pareça útil.
 
 ## Em andamento
 
@@ -23,8 +22,7 @@ instruções permanentes do projeto ficam com a abertura em branco.
 
 ### Primeiro ciclo do Reversa
 selo: neutro
-O plano do Reversa está pronto, com todas as fases por fazer. Começa depois que você disser
-o que é o iagOS.
+Clarear a ideia, escrever os requisitos e as especificações antes da primeira linha de código.
 
 ## Entregue
 
@@ -34,6 +32,8 @@ id: 2026-11-30
 - Reversa 1.3.6 instalado.
 - Repositório público no GitHub, com licença MIT.
 - Memória do agente em camadas: constituição, estado, decisões e ferramentas.
+- Identidade do projeto registrada: sistema operacional em Rust para IA e humanos.
 
 <!-- commits:inicio -->
+- 2026-11-30 · 41e2fae · Cria o quadro do projeto
 <!-- commits:fim -->
