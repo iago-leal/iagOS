@@ -22,8 +22,7 @@ fica na parte do SSD que o Mac lê e mostra o modelo exato e as peças da máqui
 ### Abrir a sessão de trabalho no Vaio
 selo: você
 Ligar o Vaio pelo SSD, entrar no Ubuntu, clonar o repositório e abrir o Claude Code dentro
-dele. A partir daí, o agente instala o que faltar. Tire também o HD corrompido de dentro do
-Vaio.
+dele. A partir daí, o agente instala o que faltar.
 
 ## Em andamento
 
