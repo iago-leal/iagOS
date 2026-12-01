@@ -1,0 +1,21 @@
+[package]
+name = "carregador"
+description = "Carregador do iagOS: aplicativo UEFI que põe o núcleo na memória e salta para ele."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "iagos"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+passagem = { path = "../passagem" }
+
+# Biblioteca de terceiros, usada só em `src/firmware.rs` (decisão 0009).
+[target.'cfg(target_os = "uefi")'.dependencies]
+uefi = { version = "0.41", default-features = false }

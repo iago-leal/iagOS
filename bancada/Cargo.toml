@@ -1,0 +1,15 @@
+[package]
+name = "bancada"
+description = "Bancada do iagOS: liga a máquina virtual e diz se o boot deu certo."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Bibliotecas de terceiros, cada uma atrás de um módulo de fronteira (decisão 0009):
+#   png    só em `src/imagem.rs`
+#   ctrlc  só em `src/sinais.rs`
+[dependencies]
+png = "0.18"
+ctrlc = { version = "3.5", features = ["termination"] }

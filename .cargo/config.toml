@@ -1,0 +1,6 @@
+[alias]
+bancada = "run -q -p bancada --"
+
+# O núcleo é ligado em endereço físico fixo (nucleo/ligacao.ld), sem relocação.
+[target.x86_64-unknown-none]
+rustflags = ["-C", "relocation-model=static"]

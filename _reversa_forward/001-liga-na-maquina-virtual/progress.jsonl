@@ -1,0 +1,29 @@
+{"ts": "2026-12-01T00:42:21Z", "action": "T001", "status": "done", "files": ["Cargo.toml", ".cargo/config.toml"]}
+{"ts": "2026-12-01T00:42:21Z", "action": "T002", "status": "done", "files": [".gitignore"]}
+{"ts": "2026-12-01T00:42:21Z", "action": "T003", "status": "done", "files": ["passagem/Cargo.toml", "carregador/Cargo.toml", "nucleo/Cargo.toml", "bancada/Cargo.toml", "Cargo.lock"]}
+{"ts": "2026-12-01T00:53:14Z", "action": "T004", "status": "done", "files": ["passagem/src/lib.rs"]}
+{"ts": "2026-12-01T01:00:21Z", "action": "T005", "status": "done", "files": ["nucleo/src/serial.rs", "nucleo/src/texto.rs"]}
+{"ts": "2026-12-01T01:00:21Z", "action": "T006", "status": "done", "files": ["nucleo/src/fonte.rs"]}
+{"ts": "2026-12-01T01:00:21Z", "action": "T007", "status": "done", "files": ["nucleo/src/tela.rs"]}
+{"ts": "2026-12-01T01:03:03Z", "action": "T008", "status": "done", "files": ["nucleo/src/main.rs", "nucleo/src/lib.rs", "nucleo/src/inicio.rs", "nucleo/ligacao.ld", "nucleo/build.rs"]}
+{"ts": "2026-12-01T01:10:27Z", "action": "T009", "status": "done", "files": ["carregador/src/elf.rs", "carregador/src/lib.rs"]}
+{"ts": "2026-12-01T01:10:28Z", "action": "T010", "status": "done", "files": ["carregador/src/memoria.rs"]}
+{"ts": "2026-12-01T01:10:28Z", "action": "T011", "status": "done", "files": ["carregador/src/video.rs", "carregador/src/serial.rs", "carregador/src/caminho.rs"]}
+{"ts": "2026-12-01T01:17:21Z", "action": "T012", "status": "done", "files": ["carregador/src/firmware.rs", "carregador/src/memoria.rs", "carregador/src/serial.rs"]}
+{"ts": "2026-12-01T01:17:22Z", "action": "T013", "status": "done", "files": ["carregador/src/main.rs", "carregador/src/lib.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T006", "status": "corrected", "files": ["nucleo/src/fonte.rs", "nucleo/src/tela.rs", "nucleo/src/inicio.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T014", "status": "done", "files": ["bancada/src/ambiente.rs", "bancada/src/compilacao.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T015", "status": "done", "files": ["bancada/src/esp.rs", "bancada/src/qemu.rs", "bancada/src/qmp.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T016", "status": "done", "files": ["bancada/src/diario.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T017", "status": "done", "files": ["bancada/src/imagem.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T018", "status": "done", "files": ["bancada/src/sinais.rs", "bancada/src/veredito.rs", "bancada/src/json.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T019", "status": "done", "files": ["bancada/src/main.rs", "bancada/src/ciclo.rs"]}
+{"ts": "2026-12-01T01:39:23Z", "action": "T020", "status": "done", "files": ["bancada/src/ciclo.rs"]}
+{"ts": "2026-12-01T01:39:38Z", "action": "T021", "status": "done", "files": ["bancada/src/referencia.rs", "bancada/referencia/tela-1280x800.png"]}
+{"ts": "2026-12-01T01:40:21Z", "action": "T022", "status": "done", "files": ["bancada/src/falhas.rs"]}
+{"ts": "2026-12-01T01:42:14Z", "action": "T023", "status": "done", "files": []}
+{"ts": "2026-12-01T01:42:21Z", "action": "T024", "status": "done", "files": []}
+{"ts": "2026-12-01T01:45:26Z", "action": "T025", "status": "done", "files": ["_reversa_forward/001-liga-na-maquina-virtual/onboarding.md"]}
+{"ts": "2026-12-01T01:45:26Z", "action": "T026", "status": "done", "files": ["passagem/LEIAME.md", "carregador/LEIAME.md", "nucleo/LEIAME.md", "bancada/LEIAME.md"]}
+{"ts": "2026-12-01T01:45:26Z", "action": "T019", "status": "corrected", "files": ["bancada/src/ciclo.rs"], "note": "na falha com marca, a bancada espera 500 ms antes da foto, para a mensagem de pânico chegar à tela"}
+{"ts": "2026-12-01T01:45:26Z", "action": "T017", "status": "corrected", "files": ["bancada/src/imagem.rs"], "note": "os testes apagam os arquivos temporários que criam"}

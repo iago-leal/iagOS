@@ -1,0 +1,27 @@
+# iagOS: workspace do Cargo.
+#
+# passagem    contrato entre carregador e núcleo (só `core`)
+# carregador  aplicativo UEFI que carrega o núcleo (alvo x86_64-unknown-uefi)
+# nucleo      núcleo do iagOS (alvo x86_64-unknown-none)
+# bancada     ferramenta do computador de desenvolvimento: liga a máquina
+#             virtual, lê o diário, tira a foto e dá o veredito
+#
+# `cargo test` na raiz roda no computador de desenvolvimento os testes de todos
+# os pacotes. Os binários de verdade do carregador e do núcleo são compilados
+# pela bancada, cada um no seu alvo (`cargo bancada ligar`).
+
+[workspace]
+resolver = "3"
+members = ["passagem", "carregador", "nucleo", "bancada"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+license = "MIT"
+publish = false
+
+[profile.release]
+opt-level = "s"
+codegen-units = 1
+debug = false

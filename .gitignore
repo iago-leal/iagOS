@@ -6,3 +6,6 @@
 
 # painel gerado pela skill quadro
 .quadro/
+
+# saída do Cargo e artefatos da bancada
+target/

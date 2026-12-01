@@ -1,0 +1,32 @@
+{
+  "schema-version": 1,
+  "started-at": "2026-11-30T21:26:00-03:00",
+  "status": "done",
+  "answers": {
+    "target": "sync",
+    "doubts": "file",
+    "optional-stages": false,
+    "on-failure": "stop"
+  },
+  "queue": [
+    {
+      "item": "O iagOS liga na máquina virtual (passagem-de-boot, carregador-uefi, nucleo-minimo, bancada)",
+      "feature-dir": "_reversa_forward/001-liga-na-maquina-virtual",
+      "status": "done",
+      "last-stage": "done (adendo vigente)",
+      "note": ""
+    },
+    {
+      "item": "Instalação no Vaio (instalacao-no-vaio)",
+      "feature-dir": "_reversa_forward/002-instalacao-no-vaio",
+      "status": "done",
+      "last-stage": "done (adendo vigente)",
+      "note": ""
+    }
+  ],
+  "warnings": [
+    "Feature 002: a instalação real na partição EFI e o teste de boot no Vaio (RF-14) ficam para o criador, com autorização de administrador.",
+    "Premissas sem prova até o teste real: P-01 e P-02 da 002 (console do GRUB, Esc abre o GRUB) e P-03 (0x200000 livre no firmware do Vaio).",
+    "BootOrder lida em 2026-11-30: 0000,2001,2002,2003; as notas de 2026-10-05 registram 2001,0000,2002,2003. Só relatado."
+  ]
+}

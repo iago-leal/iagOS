@@ -1,0 +1,16 @@
+{
+  "schema-version": 1,
+  "feature-dir": "_reversa_forward/002-instalacao-no-vaio",
+  "feature-id": "002",
+  "short-name": "instalacao-no-vaio",
+  "started-at": "2026-11-30T22:54:24-03:00",
+  "current-stage": "done",
+  "stages-completed": [
+    "requirements",
+    "plan",
+    "to-do",
+    "coding",
+    "sync"
+  ],
+  "paused-features": []
+}

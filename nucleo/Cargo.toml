@@ -1,0 +1,24 @@
+[package]
+name = "nucleo"
+description = "Núcleo do iagOS."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "nucleo"
+path = "src/main.rs"
+test = false
+bench = false
+
+[features]
+# Modos de quebra proposital, pedidos pela bancada (`cargo bancada testar-falhas`).
+# Ficam fora da compilação normal.
+quebra-panico = []
+quebra-trava = []
+
+# Só o contrato do próprio iagOS. Nenhuma biblioteca de terceiros.
+[dependencies]
+passagem = { path = "../passagem" }

@@ -281,5 +281,18 @@
     ".reversa/plan.md",
     ".reversa/version",
     ".reversa/_config/manifest.yaml"
-  ]
+  ],
+  "newproject_progress": {
+    "mode": "guiado",
+    "stage": "done",
+    "started_at": "2026-11-30T20:43:15-03:00",
+    "last_checkpoint_at": "2026-11-30T21:06:59-03:00",
+    "completed_stages": [
+      "ideator",
+      "researcher",
+      "drafter",
+      "spec-sdd"
+    ],
+    "brief": "Especificar o marco 1 do iagOS: o iagOS liga e diz o próprio nome. Primeiro na máquina virtual QEMU do Vaio, com os olhos do agente (diário serial, foto da tela e marca de sucesso no diário); depois n"
+  }
 }

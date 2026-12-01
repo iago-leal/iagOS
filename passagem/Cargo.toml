@@ -1,0 +1,11 @@
+[package]
+name = "passagem"
+description = "Passagem de boot do iagOS: o contrato entre o carregador e o núcleo."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+# Nenhuma dependência: só `core`.
+[dependencies]
